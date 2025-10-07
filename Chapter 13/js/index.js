@@ -1,49 +1,49 @@
-// const btn = document.querySelector("#btn"); //button slected 
+const btn = document.querySelector("#btn"); //button slected 
 
-// const radioButton = document.querySelectorAll("input[type='radio']"); // input filed accesed 
+const radioButton = document.querySelectorAll("input[type='radio']"); // input filed accesed 
 
-// const output  = document.querySelector("#output"); 
+const output  = document.querySelector("#output"); 
 
-// btn.addEventListener("click", ()=> {
-//     let selectedLanguage; 
+btn.addEventListener("click", ()=> {
+    let selectedLanguage; 
 
-//     for (const RadioBTN of radioButton){
-//         if(RadioBTN.checked){
-//             selectedLanguage = RadioBTN.value ;
-//             break; 
-//         }
-//     }
+    for (const RadioBTN of radioButton){
+        if(RadioBTN.checked){
+            selectedLanguage = RadioBTN.value ;
+            break; 
+        }
+    }
 
-//     output.innerHTML = selectedLanguage ;
+    output.innerHTML = selectedLanguage ;
 
-// })
+})
 
 
 
 // part 2 
-// const accept = document.querySelector("#accept"); 
+const accept = document.querySelector("#accept"); 
 
-// accept.addEventListener("click", ()=> {
+accept.addEventListener("click", ()=> {
     
-//     accept.checked = true;
+    accept.checked = true;
 
-//     if(accept.checked){
-//         alert("check mark succesfull")
-//     }
+    if(accept.checked){
+        alert("check mark succesfull")
+    }
     
-// })
+})
 
 
 // part 3 
 
 
-// const LanguageName = document.querySelector("#LanguageName"); 
+const LanguageName = document.querySelector("#LanguageName"); 
 
-// const btn = document.querySelector("#btn"); 
+const btn1 = document.querySelector("#btn1"); 
 
-// btn.addEventListener("click", ()=> {
-//     alert(LanguageName.value)
-// })
+btn.addEventListener("click", ()=> {
+    alert(LanguageName.value)
+})
 
 
 const framework = document.querySelector("#framework");

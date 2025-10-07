@@ -1,41 +1,41 @@
-// // const clickMe = document.querySelector("#clickMe"); 
+const clickMe = document.querySelector("#clickMe"); 
 
-// // clickMe.addEventListener("mousedown", ()=> {
-// //   console.log("You Have Clicked Mouse Down Button")
-// // })
+clickMe.addEventListener("mousedown", ()=> {
+  console.log("You Have Clicked Mouse Down Button")
+})
 
-// // clickMe.addEventListener("mouseup", ()=>{
-// //   console.log("mouse button is released")
-// // })
+clickMe.addEventListener("mouseup", ()=>{
+  console.log("mouse button is released")
+})
 
-// // clickMe.addEventListener("click", ()=>{
-// //   console.log("mouse button is clicked")
-// // })
+clickMe.addEventListener("click", ()=>{
+  console.log("mouse button is clicked")
+})
 
-// // clickMe.addEventListener("dblclick", ()=>{
-// //   console.log("mouse button is dblClick")
-// // })
-
-
-
-// const clickMe = document.querySelector("#clickMe"); 
-// const ChangeColor = document.querySelector("#ChangeColor");
-// let body =  document.querySelector("body"); 
-// let Text  = document.querySelector("#Text"); 
+clickMe.addEventListener("dblclick", ()=>{
+  console.log("mouse button is dblClick")
+})
 
 
-// clickMe.addEventListener("click", ()=> {
-//   body.style.backgroundColor = "red"
-// })
 
-// ChangeColor.addEventListener("click", ()=> {
+const clickMe1 = document.querySelector("#clickMe1"); 
+const ChangeColor = document.querySelector("#ChangeColor");
+let body =  document.querySelector("body"); 
+let Text  = document.querySelector("#Text"); 
 
-//   body.style.backgroundColor = "black"
-// })
 
-// Text.addEventListener("click", ()=> {
-//   Text.style.color = "tomato"
-// })
+clickMe.addEventListener("click", ()=> {
+  body.style.backgroundColor = "red"
+})
+
+ChangeColor.addEventListener("click", ()=> {
+
+  body.style.backgroundColor = "black"
+})
+
+Text.addEventListener("click", ()=> {
+  Text.style.color = "tomato"
+})
 
 
 

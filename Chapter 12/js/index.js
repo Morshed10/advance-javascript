@@ -1,39 +1,39 @@
-// const menu =  document.querySelector("#menu"); 
+const menu =  document.querySelector("#menu"); 
 
 
-// menu.addEventListener("click", (event)=>{
-//     let target = event.target; 
+menu.addEventListener("click", (event)=>{
+    let target = event.target; 
 
-//     switch(target.id){
-//         case "Home":
-//             console.log("You Have Clicked Home Button");
-//             break;
-//         case "About":
-//             console.log("you have cliicked about button");
-//             break;
-//         case "report": 
-//             console.log("you have clicked report button");
-//             break; 
-//     }
-// })
-
-
-
-// const myButton =  document.querySelector("#myButton"); 
-
-// myButton.addEventListener("click", ()=> {
-//     alert("button was clicked")
-// })
-
-
-// const event = new Event("click"); // cons
-
-// myButton.dispatchEvent(event) // method 
+    switch(target.id){
+        case "Home":
+            console.log("You Have Clicked Home Button");
+            break;
+        case "About":
+            console.log("you have cliicked about button");
+            break;
+        case "report": 
+            console.log("you have clicked report button");
+            break; 
+    }
+})
 
 
 
+const myButton =  document.querySelector("#myButton"); 
 
-const myButton = document.querySelector("#myButton"); // bututon 
+myButton.addEventListener("click", ()=> {
+    alert("button was clicked")
+})
+
+
+const event = new Event("click"); // cons
+
+myButton.dispatchEvent(event) // method 
+
+
+
+
+const myButton1 = document.querySelector("#myButton1"); // bututon 
 
 myButton.addEventListener("click", ()=> {
 
